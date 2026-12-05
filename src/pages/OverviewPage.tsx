@@ -74,7 +74,7 @@ export default function OverviewPage({ onNavigate, onOpenLightbox }: OverviewPag
             <figure className="h-full min-h-[280px] sm:min-h-[340px] flex flex-col bg-white border border-[#DCE1E8] rounded-lg overflow-hidden">
               <div className="relative flex-1 min-h-[260px] bg-[#141B29] overflow-hidden">
                 <img
-                  src="/images/lab/prt_conveyor.jpg"
+                  src={`${import.meta.env.BASE_URL}images/lab/prt_conveyor.jpg`}
                   alt="Scaled Evansdale 2050 PRT industrial conveyor loop with pneumatic valves and wind turbines inside the WVU Critical Infrastructure Lab."
                   className="w-full h-full lg:h-full object-cover"
                 />
@@ -82,7 +82,7 @@ export default function OverviewPage({ onNavigate, onOpenLightbox }: OverviewPag
                   type="button"
                   onClick={() =>
                     onOpenLightbox({
-                      src: '/images/lab/prt_conveyor.jpg',
+                      src: `${import.meta.env.BASE_URL}images/lab/prt_conveyor.jpg`,
                       alt: 'Scaled Evansdale 2050 PRT industrial conveyor loop with pneumatic valves and wind turbines inside the WVU Critical Infrastructure Lab.',
                       caption:
                         'Evansdale 2050 Testbed — PRT conveyor loop, pneumatic sortation valves, and wind turbines.',
