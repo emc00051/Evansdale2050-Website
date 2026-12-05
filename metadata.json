@@ -1,0 +1,6 @@
+{
+  "name": "Critical Infrastructure Lab — Evansdale 2050 | WVU",
+  "description": "West Virginia University's Cyber-physical Critical Infrastructure and Defense Lab (Evansdale 2050), led by Dr. Mohamed Hefeida in the Statler College of Engineering and Mineral Resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
