@@ -161,7 +161,7 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
       { label: 'Control / Motor Power', value: '24VDC Control · 3PH / 240VAC Motor' },
       { label: 'Sensing', value: 'Retroreflective Photo Eyes & SICK CLV305' },
     ],
-    image: '${import.meta.env.BASE_URL}images/lab/prt_conveyor.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/prt_conveyor.jpg`,
     imageAlt:
       'Fully installed Evansdale 2050 PRT conveyor loop with industrial drive motor, pneumatic actuators, optical sensors, and wind turbines in the background.',
     imageCaption:
@@ -189,7 +189,7 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
       { label: 'Edge AI Compute', value: 'NVIDIA Jetson Nano / Xavier' },
       { label: 'Simulation Tools', value: 'SUMO · NS3 · CARLA · Python ML' },
     ],
-    image: '${import.meta.env.BASE_URL}images/lab/traffic_intersection.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/traffic_intersection.jpg`,
     imageAlt:
       'Scaled model intersection on the Evansdale 2050 table with yellow LED traffic lights, crosswalk lanes, and 3D-printed WVU campus buildings.',
     imageCaption:
@@ -217,7 +217,7 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
       { label: 'Storage & Bus', value: '24VDC Generation · 24V 100Ah Battery' },
       { label: 'Target Impact', value: '~10% Energy Reduction via Smart Dispatch' },
     ],
-    image: '${import.meta.env.BASE_URL}images/lab/power_cabinet.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/power_cabinet.jpg`,
     imageAlt:
       'Student-wired industrial power generation control cabinet housing DIN-rail relays, CompactLogix PLC, wireways, and a 24V 100Ah LiTime battery bank.',
     imageCaption:
@@ -244,7 +244,7 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
       { label: 'Communication', value: 'Ethernet/IP & PLC Trigger/Status Flags' },
       { label: 'Core Lesson', value: 'Throughput vs. Precision Timing Trade-offs' },
     ],
-    image: '${import.meta.env.BASE_URL}images/lab/early_table_footprint.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/early_table_footprint.jpg`,
     imageAlt:
       'Early Evansdale 2050 aluminum lab table showing the conveyor loop beside taped campus building footprints including MRB, ESB, ERB, AERB, and NRC.',
     imageCaption:
@@ -271,7 +271,7 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
       { label: 'Focus', value: 'Outage Failover · Load Prioritization' },
       { label: 'Planned Expansion', value: 'Campus-Wide Energy Budgeting' },
     ],
-    image: '${import.meta.env.BASE_URL}images/lab/asi_nodes.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/asi_nodes.jpg`,
     imageAlt:
       'Industrial Bihl+Wiedemann ASi distributed I/O nodes mounted beneath the Evansdale 2050 table with yellow trunk cabling.',
     imageCaption:
@@ -281,12 +281,12 @@ export const LAB_SUBSYSTEMS: LabSubsystem[] = [
 
 export const LAB_GALLERY_EXTRA = [
   {
-    image: '${import.meta.env.BASE_URL}images/lab/blade_windmill.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/blade_windmill.jpg`,
     alt: 'Horizontal blade-type wind turbine mounted beside the Evansdale 2050 campus table and 3D-printed buildings.',
     caption: 'Fig. 6 — Blade-type wind turbine positioned above the south-side traffic network and 3D-printed Evansdale buildings.',
   },
   {
-    image: '${import.meta.env.BASE_URL}images/lab/spiral_windmill.jpg',
+    image: `${import.meta.env.BASE_URL}images/lab/spiral_windmill.jpg`,
     alt: 'Vertical spiral-type wind turbines in white, red, and blue mounted at the edge of the Evansdale 2050 table.',
     caption: 'Fig. 7 — Vertical spiral-type wind turbines installed for low-turbulence clean energy harvesting tests.',
   },
