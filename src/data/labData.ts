@@ -543,7 +543,7 @@ export const LAB_DOCUMENTS: LabDocument[] = [
     dateOrContext: 'Technical Progress Report · Dr. Mohamed Hefeida & Lab Team',
     description:
       'Detailed subsystem engineering status, SUMO/ML traffic graphs, PRT user interface design, power cabinet schematics, and IEEE citation.',
-    href: '/assets/aistudio/CCIDL_Summary_report_Sep_2025_V1_MH_9cd35aa1.pdf',
+    href: `${import.meta.env.BASE_URL}assets/aistudio/CCIDL_Summary_report_Sep_2025_V1_MH_9cd35aa1.pdf`,
     kind: 'pdf',
     buttonLabel: 'Open PDF Report',
   },
