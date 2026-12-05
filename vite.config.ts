@@ -14,7 +14,7 @@ export default defineConfig(() => {
       // in production builds. Do not remove.
       {
         plugins: [react()],
-        name: base,
+        name: '/Evansdale2050-Website/',
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
