@@ -13,7 +13,8 @@ export default defineConfig(() => {
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
       {
-        name: 'copy-unbundled-src-assets',
+        plugins: [react()],
+        name: base,
         apply: 'build',
         closeBundle(error?: Error): void {
           if (error) {
